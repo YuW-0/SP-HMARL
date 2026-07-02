@@ -1,0 +1,96 @@
+{
+  "scheduler_mode": "security_level_ca_q",
+  "state_dim": 8,
+  "per_ca_feature_dim": 8,
+  "n_na": 20,
+  "action_dim": 4,
+  "security_action_dim": 4,
+  "ca_action_dim": 20,
+  "actions": [
+    {
+      "name": "lockdown",
+      "final_k": 3,
+      "candidate_pool_k": 3
+    },
+    {
+      "name": "strict",
+      "final_k": 4,
+      "candidate_pool_k": 5
+    },
+    {
+      "name": "normal",
+      "final_k": 5,
+      "candidate_pool_k": 10
+    },
+    {
+      "name": "audit",
+      "final_k": 5,
+      "candidate_pool_k": 15
+    }
+  ],
+  "args": {
+    "selector_checkpoint": "models/selector_full/policy_net_state_dict.pth",
+    "output_dir": "models/scheduler_ablation",
+    "device": null,
+    "seed": 42,
+    "n_na": 20,
+    "base_k": 5,
+    "min_k": 1,
+    "default_high": 3,
+    "transactions_per_step": 1,
+    "malicious_count": 4,
+    "malicious_counts": null,
+    "malicious_ratios": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "malicious_schedule_mode": "cycle",
+    "malicious_block_size": null,
+    "attack_type": "TMA",
+    "mixed_attack_enabled": true,
+    "enable_stain_memory": false,
+    "episodes": 800,
+    "steps_per_episode": 200,
+    "execution_cycles": 50,
+    "warmup_first_round": true,
+    "lr": 0.0003,
+    "lr_scheduler": "cosine",
+    "lr_min": null,
+    "lr_warmup_ratio": 0.05,
+    "lr_decay_start_ratio": 0.7,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 1000,
+    "epsilon_episode_decay": 0.97,
+    "memory_size": 20000,
+    "batch_size": 128,
+    "min_memory_size": 512,
+    "target_update": 100,
+    "high_ratios": null,
+    "selected_malicious_rate_weight": 5.0,
+    "candidate_malicious_rate_weight": 2.0,
+    "selected_stain_mean_weight": 1.0,
+    "selected_stain_p80_weight": 0.5,
+    "malicious_detection_weight": 0.0,
+    "k_collapse_penalty_weight": 0.3,
+    "candidate_pool_retention_weight": 0.15,
+    "ca_slate_loss_weight": 0.5,
+    "scheduler_aux_label_weight": 0.1,
+    "log_interval": 10,
+    "plot_results": true,
+    "plot_pdf": true
+  },
+  "resolved_enable_stain_memory": false,
+  "node_level_attack_weights": {
+    "TMA": 0.6,
+    "ME": 0.15,
+    "OSA": 0.15,
+    "OOA": 0.1
+  },
+  "loss_count": 1889,
+  "final_epsilon": 0.05
+}

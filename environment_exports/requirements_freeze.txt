@@ -1,0 +1,159 @@
+aiohappyeyeballs @ file:///croot/aiohappyeyeballs_1755769838153/work
+aiohttp @ file:///croot/aiohttp_1734687138658/work
+aiosignal @ file:///tmp/build/80754af9/aiosignal_1637843061372/work
+anaconda-anon-usage @ file:///home/task_176160626771849/conda-bld/anaconda-anon-usage_1761606317374/work
+anaconda-auth @ file:///home/task_175951357341982/conda-bld/anaconda-cloud-auth-split_1759513627280/work
+anaconda-catalogs @ file:///croot/anaconda-catalogs_1747774708830/work
+anaconda-cli-base @ file:///home/task_176229491056827/conda-bld/anaconda-cli-base_1762294961738/work
+anaconda-client @ file:///home/task_175771034372057/conda-bld/anaconda-client_1757710903259/work
+anaconda-project @ file:///croot/anaconda-project_1746215289992/work
+annotated-types @ file:///home/task_176174488330724/conda-bld/annotated-types_1761744897939/work
+archspec @ file:///croot/archspec_1709217642129/work
+attrs @ file:///home/task_176235654487424/conda-bld/attrs_1762356877102/work
+backports.tarfile @ file:///croot/backports.tarfile_1728485181323/work
+beautifulsoup4 @ file:///croot/beautifulsoup4-split_1756453090369/work
+boltons @ file:///croot/boltons_1751383775419/work
+Brotli @ file:///home/task_176236349601924/conda-bld/brotli-split_1762363509186/work
+brotlicffi @ file:///home/task_176174500271162/conda-bld/brotlicffi_1761745022849/work
+certifi @ file:///home/task_176313478881058/conda-bld/certifi_1763135330066/work/certifi
+cffi @ file:///home/task_176183215235376/conda-bld/cffi_1761832773734/work
+chardet @ file:///croot/chardet_1755516360657/work
+charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
+click @ file:///croot/click_1744271578095/work
+cloudpickle @ file:///croot/cloudpickle_1751309439603/work
+colorama @ file:///work/ci_py311/colorama_1676827038675/work
+conda @ file:///croot/conda_1749171252582/work/conda-src
+conda-anaconda-telemetry @ file:///croot/conda-anaconda-telemetry_1755883788794/work
+conda-anaconda-tos @ file:///croot/conda-anaconda-tos_1755123313635/work
+conda-build @ file:///home/task_175933927783122/conda-bld/conda-build_1759339356620/work
+conda-content-trust @ file:///croot/conda-content-trust_1714483159009/work
+conda-libmamba-solver @ file:///croot/conda-libmamba-solver_1745607008911/work/src
+conda-pack @ file:///croot/conda-pack_1752674263201/work
+conda-package-handling @ file:///home/task_176236637588516/conda-bld/conda-package-handling_1762366406048/work
+conda_index @ file:///home/task_176132173272840/conda-bld/conda-index_1761321812745/work
+conda_package_streaming @ file:///home/task_176236147649632/conda-bld/conda-package-streaming_1762361631517/work
+contourpy==1.3.3
+cryptography @ file:///home/task_176193136107212/conda-bld/cryptography-split_1761931979270/work
+cycler==0.12.1
+cytoolz @ file:///croot/cytoolz_1736803755750/work
+dask @ file:///home/task_176301889303953/conda-bld/dask-core_1763018906832/work
+dask-expr @ file:///croot/dask-expr_1754489115505/work
+defusedxml @ file:///tmp/build/80754af9/defusedxml_1615228127516/work
+Deprecated @ file:///home/task_175853087543510/conda-bld/deprecated_1758530890090/work
+distro @ file:///croot/distro_1714488253808/work
+evalidate @ file:///croot/evalidate_1743605997870/work
+fastjsonschema @ file:///croot/python-fastjsonschema_1731939362158/work
+filelock @ file:///home/task_176241979116072/conda-bld/filelock_1762419845875/work
+fonttools==4.60.1
+frozendict @ file:///home/task_176175051791416/conda-bld/frozendict_1761750665697/work
+frozenlist @ file:///home/task_176106175958168/conda-bld/frozenlist_1761062013359/work
+fsspec @ file:///home/task_176243240479265/conda-bld/fsspec_1762432436009/work
+gmpy2 @ file:///croot/gmpy2_1738085463648/work
+idna @ file:///home/task_176191178300919/conda-bld/idna_1761911982343/work
+importlib_metadata @ file:///croot/importlib_metadata-suite_1732633488278/work
+intake @ file:///croot/intake_1752749524730/work
+jaraco.classes @ file:///tmp/build/80754af9/jaraco.classes_1620983179379/work
+jaraco.context @ file:///croot/jaraco.context_1728505015448/work
+jaraco.functools @ file:///croot/jaraco.functools_1740408111753/work
+jeepney @ file:///tmp/build/80754af9/jeepney_1627537048313/work
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+joblib @ file:///home/task_175792631885856/conda-bld/joblib_1757926347015/work
+jsonpatch @ file:///croot/jsonpatch_1714483231291/work
+jsonpointer==2.1
+jsonschema @ file:///home/task_176245919750914/conda-bld/jsonschema_1762459248171/work
+jsonschema-specifications @ file:///home/task_176278841754749/conda-bld/jsonschema-specifications_1762788431432/work
+jupyter_core @ file:///croot/jupyter_core_1751991368470/work
+keyring @ file:///croot/keyring_1745484691218/work
+kiwisolver==1.4.9
+libarchive-c @ file:///croot/python-libarchive-c_1726069797193/work
+libmambapy @ file:///croot/mamba-split_1734469461757/work/libmambapy
+lief @ file:///croot/lief_1746658717971/work/api/python
+locket @ file:///work/ci_py311/locket_1676827274546/work
+markdown-it-py @ file:///croot/markdown-it-py_1684279902645/work
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.7
+mdurl @ file:///home/task_175855215063312/conda-bld/mdurl_1758552166963/work
+menuinst @ file:///home/task_176286076160157/conda-bld/menuinst_1762860805574/work
+mkl-service==2.4.0
+mkl_fft @ file:///io/mkl313/mkl_fft_1730824109137/work
+mkl_random @ file:///io/mkl313/mkl_random_1730823916628/work
+more-itertools @ file:///home/task_176112148119496/conda-bld/more-itertools_1761121528011/work
+mpmath @ file:///croot/mpmath_1690848262763/work
+msgpack @ file:///croot/msgpack-python_1750958623279/work
+multidict @ file:///home/task_176056679629209/conda-bld/multidict_1760566848360/work
+nbformat @ file:///croot/nbformat_1728049424075/work
+networkx @ file:///croot/networkx_1756709277056/work
+numpy @ file:///croot/numpy_and_numpy_base_1747238018250/work/dist/numpy-2.2.5-cp311-cp311-linux_x86_64.whl#sha256=05623b43d4027381cda37af2243096d2dbb16d8305e75fbaaa7570a633fea569
+nvidia-cublas-cu12==12.1.3.1
+nvidia-cuda-cupti-cu12==12.1.105
+nvidia-cuda-nvrtc-cu12==12.1.105
+nvidia-cuda-runtime-cu12==12.1.105
+nvidia-cudnn-cu12==9.1.0.70
+nvidia-cufft-cu12==11.0.2.54
+nvidia-curand-cu12==10.3.2.106
+nvidia-cusolver-cu12==11.4.5.107
+nvidia-cusparse-cu12==12.1.0.106
+nvidia-nccl-cu12==2.21.5
+nvidia-nvjitlink-cu12==12.9.86
+nvidia-nvtx-cu12==12.1.105
+packaging @ file:///home/task_176104885106445/conda-bld/packaging_1761049078006/work
+pandas==2.3.3
+partd @ file:///croot/partd_1736803412080/work
+pillow==11.3.0
+pkce @ file:///croot/pkce_1690384816590/work
+pkginfo @ file:///croot/pkginfo_1743184746806/work
+platformdirs @ file:///home/task_176235638439362/conda-bld/platformdirs_1762356487841/work
+pluggy @ file:///croot/pluggy_1733169602837/work
+propcache @ file:///croot/propcache_1744012718189/work
+psutil @ file:///home/task_176189642143064/conda-bld/psutil_1761896460324/work
+pycosat @ file:///croot/pycosat_1736868416091/work
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pydantic @ file:///home/task_176250530830630/conda-bld/pydantic_1762505362448/work
+pydantic-settings @ file:///home/task_175878415080499/conda-bld/pydantic-settings_1758784193193/work
+pydantic_core @ file:///home/task_176059738144959/conda-bld/pydantic-core_1760597434931/work
+Pygments @ file:///home/task_176243133773609/conda-bld/pygments_1762431407413/work
+PyJWT @ file:///croot/pyjwt_1736178889029/work
+pyparsing==3.2.5
+PySocks @ file:///home/task_176175228059944/conda-bld/pysocks_1761753009523/work
+python-dateutil @ file:///croot/python-dateutil_1716495738603/work
+python-dotenv @ file:///croot/python-dotenv_1745610241282/work
+pytz @ file:///croot/pytz_1752135852232/work
+PyYAML @ file:///croot/pyyaml_1728657952215/work
+readchar @ file:///home/task_176061334066609/conda-bld/readchar_1760613353483/work
+referencing @ file:///home/task_176253671877526/conda-bld/referencing_1762536887102/work
+requests @ file:///home/task_176235919505742/conda-bld/requests_1762359593170/work
+requests-toolbelt @ file:///croot/requests-toolbelt_1690874004362/work
+rich @ file:///home/task_176037557380661/conda-bld/rich_1760375627999/work
+rpds-py @ file:///home/task_176236646757578/conda-bld/rpds-py_1762366482749/work
+ruamel-yaml-conda @ file:///work/ci_py311/ruamel_yaml_1676845707897/work
+ruamel.yaml @ file:///home/task_176253595816597/conda-bld/ruamel.yaml_1762535970580/work
+ruamel.yaml.clib @ file:///home/task_176253017872328/conda-bld/ruamel.yaml.clib_1762530230360/work
+scikit-learn @ file:///croot/scikit-learn_1737988764076/work
+scipy @ file:///croot/scipy_1753384405186/work/dist/scipy-1.16.0-cp311-cp311-linux_x86_64.whl#sha256=73630e3030511a4d41e5331c32fe4c71ed2f5470dc5a546981f7931d7da292b9
+SecretStorage @ file:///work/ci_py311_2/secretstorage_1679339060489/work
+semver @ file:///home/task_176190312047225/conda-bld/semver_1761903188648/work
+shellingham @ file:///home/task_176191202301709/conda-bld/shellingham_1761912204592/work
+six @ file:///croot/six_1744271502820/work
+sklearn-compat @ file:///croot/sklearn-compat_1738003921409/work
+soupsieve @ file:///croot/soupsieve_1696347547217/work
+sympy==1.13.1
+threadpoolctl @ file:///croot/threadpoolctl_1719407800858/work
+tomli @ file:///croot/tomli_1753774587605/work
+toolz @ file:///croot/toolz_1736796253816/work
+torch==2.5.1+cu121
+torchaudio==2.5.1+cu121
+torchvision==0.20.1+cu121
+tornado @ file:///croot/tornado_1748956929273/work
+tqdm @ file:///home/task_176286286867676/conda-bld/tqdm_1762863348022/work
+traitlets @ file:///croot/traitlets_1718227057033/work
+triton==3.1.0
+truststore @ file:///home/task_176252090921746/conda-bld/truststore_1762520922801/work
+typer @ file:///home/task_175758068094514/conda-bld/typer_1757580710585/work
+typing-inspection @ file:///home/task_176061348755839/conda-bld/typing-inspection_1760614176595/work
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tzdata==2025.2
+urllib3 @ file:///croot/urllib3_1750775463400/work
+wrapt @ file:///croot/wrapt_1736540904746/work
+yarl @ file:///home/task_176224995305590/conda-bld/yarl_1762250141507/work
+zipp @ file:///croot/zipp_1732630741423/work
+zstandard @ file:///croot/zstandard_1731356346222/work
